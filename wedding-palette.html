@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Палітра · Микола & Юля</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    background: #F7F4EF;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .card {
+    background: #FDFBF8;
+    border-radius: 20px;
+    padding: 2.5rem 2.5rem 2rem;
+    max-width: 780px;
+    width: 100%;
+    box-shadow: 0 2px 40px rgba(100, 85, 60, 0.08);
+  }
+
+  .header {
+    margin-bottom: 2rem;
+  }
+
+  .title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 28px;
+    color: #3a3228;
+    letter-spacing: 0.02em;
+    margin-bottom: 4px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    color: #a09080;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* --- PALETTE STRIP --- */
+  .strip-wrap {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+
+  .strip {
+    display: flex;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100px;
+    cursor: crosshair;
+  }
+
+  .swatch {
+    flex: 1;
+    position: relative;
+    transition: flex 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .swatch:hover {
+    flex: 2.4;
+  }
+
+  .swatch-tooltip {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .swatch:hover .swatch-tooltip {
+    opacity: 1;
+  }
+
+  .swatch-name {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+  }
+
+  .swatch-hex {
+    font-size: 10px;
+    font-family: monospace;
+    opacity: 0.75;
+  }
+
+  /* --- HINT --- */
+  .hint {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: #b0a090;
+    letter-spacing: 0.04em;
+  }
+
+  .hint svg {
+    opacity: 0.5;
+  }
+
+  /* --- FOOTER --- */
+  .footer {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 0.5px solid #e8e0d4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .date-loc {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: #8a7a6a;
+  }
+
+  .mood {
+    font-size: 11px;
+    color: #b0a090;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <h1 class="title">Микола & Юля</h1>
+    <p class="subtitle">Колірна палітра · дрес-код</p>
+  </div>
+
+  <div class="strip-wrap">
+    <div class="strip">
+
+      <div class="swatch" style="background:#B8D8E8;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#1A5070;">Небо</span>
+          <span class="swatch-hex" style="color:#1A5070;">#B8D8E8</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#7FB3CC;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#fff;">Блакить</span>
+          <span class="swatch-hex" style="color:#fff;">#7FB3CC</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#E8D5A3;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#7a5c20;">Ніжно-жовтий</span>
+          <span class="swatch-hex" style="color:#7a5c20;">#E8D5A3</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#C9A96E;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#5a3a10;">Пшениця</span>
+          <span class="swatch-hex" style="color:#5a3a10;">#C9A96E</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#D4C5B0;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#6a5540;">Бежевий</span>
+          <span class="swatch-hex" style="color:#6a5540;">#D4C5B0</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#8C9E7E;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#fff;">Шавлія</span>
+          <span class="swatch-hex" style="color:#fff;">#8C9E7E</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#6B7C5C;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#fff;">Оливка</span>
+          <span class="swatch-hex" style="color:#fff;">#6B7C5C</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#8B7355;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#fff;">Шоколадний</span>
+          <span class="swatch-hex" style="color:#fff;">#8B7355</span>
+        </div>
+      </div>
+
+      <div class="swatch" style="background:#A0A89A;">
+        <div class="swatch-tooltip">
+          <span class="swatch-name" style="color:#fff;">Сіро-зелений</span>
+          <span class="swatch-hex" style="color:#fff;">#A0A89A</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="hint">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+      <circle cx="12" cy="9" r="2.5"/>
+    </svg>
+    наведіть курсор на відтінок, щоб побачити назву
+  </div>
+
+  <div class="footer">
+    <span class="date-loc">19 липня 2026 · Київ, Галявина під вітрилами</span>
+    <span class="mood">ліс · золота година · небо</span>
+  </div>
+</div>
+
+</body>
+</html>
